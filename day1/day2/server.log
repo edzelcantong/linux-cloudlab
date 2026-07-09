@@ -1,0 +1,21 @@
+2026-05-18 00:01:12 INFO  Server started on port 80
+2026-05-18 00:02:45 INFO  User admin logged in from 192.168.1.10
+2026-05-18 00:03:11 ERROR Failed to connect to database
+2026-05-18 00:04:22 INFO  User john logged in from 192.168.1.15
+2026-05-18 00:05:33 WARN  High memory usage detected: 87%
+2026-05-18 00:06:01 ERROR Disk read timeout on /dev/sdb
+2026-05-18 00:07:14 INFO  Backup completed successfully
+2026-05-18 00:08:55 ERROR Failed to connect to database
+2026-05-18 00:09:30 INFO  User sarah logged in from 10.0.0.5
+2026-05-18 00:10:44 WARN  CPU usage spike: 95%
+2026-05-18 00:11:22 ERROR Permission denied: /etc/ssl/private/key.pem
+2026-05-18 00:12:05 INFO  Health check passed
+2026-05-18 00:13:17 ERROR Failed to connect to database
+2026-05-18 00:14:09 INFO  User admin logged out
+2026-05-18 00:15:33 WARN  Low disk space on /dev/sda: 91% full
+2026-05-18 00:16:44 INFO  SSL certificate renewed successfully
+2026-05-18 00:17:55 ERROR Nginx failed to reload config
+2026-05-18 00:18:12 INFO  User john logged out
+2026-05-18 00:19:30 WARN  Memory usage critical: 94%
+2026-05-18 00:20:01 ERROR Failed to connect to database
+2026-05-18 00:21:00 ERROR New critical failure detected
